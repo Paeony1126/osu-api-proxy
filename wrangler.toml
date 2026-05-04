@@ -1,4 +1,4 @@
-name = "osu-api-proxy-2"
+name = "osu-api-proxy"
 main = "src/index.ts"
 compatibility_date = "2024-09-01"
 
